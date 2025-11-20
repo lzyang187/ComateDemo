@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    max-width: 800px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.game-info {
+    flex: 1;
+    min-width: 200px;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+}
+
+.game-info div {
+    margin: 10px 0;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #495057;
+}
+
+#next-piece {
+    border: 2px solid #6c757d;
+    border-radius: 5px;
+    margin-top: 10px;
+    background: #fff;
+}
+
+.game-board {
+    flex: 2;
+    min-width: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#tetris {
+    border: 3px solid #343a40;
+    border-radius: 5px;
+    background: #000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.controls {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+#start-btn {
+    background: #28a745;
+    color: white;
+}
+
+#start-btn:hover {
+    background: #218838;
+    transform: translateY(-2px);
+}
+
+#pause-btn {
+    background: #ffc107;
+    color: #212529;
+}
+
+#pause-btn:hover {
+    background: #e0a800;
+    transform: translateY(-2px);
+}
+
+#reset-btn {
+    background: #dc3545;
+    color: white;
+}
+
+#reset-btn:hover {
+    background: #c82333;
+    transform: translateY(-2px);
+}
+
+.instructions {
+    width: 100%;
+    background: #e9ecef;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #007bff;
+}
+
+.instructions h3 {
+    color: #495057;
+    margin-top: 0;
+}
+
+.instructions p {
+    margin: 5px 0;
+    color: #6c757d;
+}
+
+/* 方块颜色 */
+.block-i { background-color: #00f0f0; }
+.block-o { background-color: #f0f000; }
+.block-t { background-color: #a000f0; }
+.block-s { background-color: #00f000; }
+.block-z { background-color: #f00000; }
+.block-j { background-color: #0000f0; }
+.block-l { background-color: #f0a000; }
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .game-container {
+        flex-direction: column;
+        padding: 15px;
+    }
+    
+    .game-info, .game-board {
+        width: 100%;
+    }
+    
+    .controls {
+        flex-wrap: wrap;
+    }
+}
